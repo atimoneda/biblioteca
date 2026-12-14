@@ -2,7 +2,7 @@
 layout: post
 title: "El Laberinto de los Espíritus"
 author: "Carlos Ruiz Zafón"
-image: "/assets/images/el_laberinto_de_los_espíritus.webp"
+image: "/assets/images/el_laberinto_de_los_espiritus.webp"
 date: 2025-11-19
 tags: [2025, "novel·la"]
 nota: "9/10"

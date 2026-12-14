@@ -19,8 +19,8 @@
           <span class="fs-6 fw-bold letter-spacing-1 text-nowrap">La Llibreria</span>
         </div>
         <ul class="nav flex-column">
-          <li class="nav-item"><a class="nav-link text-white" href="/biblioteca/">La Llibreria</a></li>
-          <li class="nav-item"><a class="nav-link text-white" href="/biblioteca/about/">Sobre</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="{{ '/' | relative_url }}">La Llibreria</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="{{ '/about/' | relative_url }}">Sobre</a></li>
         </ul>
         {% include archive-years.html %}
       </nav>
@@ -43,8 +43,8 @@
         </div>
         <div class="offcanvas-body">
           <ul class="nav flex-column">
-            <li class="nav-item"><a class="nav-link text-white" href="/biblioteca/">La Llibreria</a></li>
-            <li class="nav-item"><a class="nav-link text-white" href="/biblioteca/about/">Sobre</a></li>
+            <li class="nav-item"><a class="nav-link text-white" href="{{ '/' | relative_url }}">La Llibreria</a></li>
+            <li class="nav-item"><a class="nav-link text-white" href="{{ '/about/' | relative_url }}">Sobre</a></li>
           </ul>
           {% include archive-years.html %}
         </div>
