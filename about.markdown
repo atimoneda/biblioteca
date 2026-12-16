@@ -4,7 +4,7 @@ title: Sobre el blog
 permalink: /about/
 ---
 
-<div class="card mx-auto" style="max-width: 800px;">
+<div class="card info-card mx-auto">
   <div class="card-body">
     <h2 class="card-title">Sobre aquest blog</h2>
     <p class="card-text">

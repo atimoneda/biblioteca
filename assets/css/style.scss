@@ -56,6 +56,20 @@ body {
   border-radius: 0 !important;
 }
 
+.site-hero {
+  background-image: url("https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=1500&q=80");
+  background-size: cover;
+  background-position: center;
+  min-height: 150px;
+}
+
+.desktop-sidebar {
+  width: 240px;
+  height: 100vh;
+  position: sticky;
+  top: 0;
+}
+
 .book-cover {
   width: 250px;
   height: auto;
@@ -130,6 +144,24 @@ body {
   border-radius: 12px;
   padding: 1rem;
   transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.review-card,
+.preview-card {
+  max-width: 900px;
+}
+
+.preview-card {
+  max-height: 900px;
+}
+
+.info-card {
+  max-width: 800px;
+}
+
+.review-card-title,
+.preview-title-link {
+  font-size: 1.6rem;
 }
 
 /* Suau efecte al passar-hi el ratolí */

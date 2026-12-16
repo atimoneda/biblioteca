@@ -1,4 +1,4 @@
-<div class="card mb-4 mx-auto" style="max-width: 900px; max-height: 900px;">
+<div class="card preview-card mb-4 mx-auto">
     <div class="row g-0 h-100">
       <!-- Columna de la imatge -->
       <div class="col-md-4 text-center p-3">
@@ -11,7 +11,7 @@
       <div class="col-md-8 d-flex flex-column justify-content-between p-3">
         <div>
           <h4 class="card-title mb-1">
-            <a href="{{ post.url | relative_url }}" class="text-decoration-none text-dark" style="font-size: 1.6rem;">
+            <a href="{{ post.url | relative_url }}" class="preview-title-link text-decoration-none text-dark">
               {{ post.title }}
             </a>
           </h4>
@@ -29,20 +29,7 @@
         <!-- Peu de la targeta -->
         <div class="d-flex justify-content-between align-items-center mt-4">
             <small class="text-muted mb-0">
-              Publicat el {{ post.date | date: "%-d de %B de %Y" 
-              | replace: "January", "gener"
-              | replace: "February", "febrer"
-              | replace: "March", "març"
-              | replace: "April", "abril"
-              | replace: "May", "maig"
-              | replace: "June", "juny"
-              | replace: "July", "juliol"
-              | replace: "August", "agost"
-              | replace: "September", "setembre"
-              | replace: "October", "octubre"
-              | replace: "November", "novembre"
-              | replace: "December", "desembre"
-            }}
+              Publicat el {% include date-ca.html date=post.date %}
             </small>
             {% if post.tags %}
               <div class="text-end">
